@@ -21,4 +21,6 @@ MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
 cat /tmp/out/entry.txt
 ```
 
-No dependencies beyond the Python standard library.
+No dependencies beyond the Python standard library. An empty
+`MAKEFUN_OUTPUT_DIR` counts as unset, and if `/output` is not writable
+the script falls back to a local `./output` directory.
